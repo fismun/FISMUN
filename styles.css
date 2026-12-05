@@ -1,0 +1,260 @@
+﻿/* =================================
+FISMUN — OFFICIAL WEBSITE
+BRAND: NAVY / IVORY / ORANGE
+================================= */
+
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+html {
+	scroll-behavior: smooth;
+}
+
+body {
+	font-family: Arial, sans-serif;
+	background-color: #F4F0E7;
+	color: #17243A;
+	line-height: 1.7;
+}
+
+/* NAVIGATION */
+
+header {
+	background-color: #101D32;
+	padding: 22px 7%;
+}
+
+.navbar {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+}
+
+.logo {
+	font-family: Georgia, serif;
+	font-size: 30px;
+	font-weight: bold;
+	color: #F4F0E7;
+	text-decoration: none;
+	letter-spacing: 2px;
+}
+
+.logo span,
+footer h2 span {
+	color: #D77B43;
+}
+
+.nav-links {
+	display: flex;
+	list-style: none;
+	gap: 30px;
+}
+
+.nav-links a {
+	color: #F4F0E7;
+	text-decoration: none;
+	font-size: 12px;
+	letter-spacing: 1px;
+	text-transform: uppercase;
+}
+
+.nav-links a:hover {
+	color: #D99A61;
+}
+
+.nav-button {
+	color: #F4F0E7;
+	border: 1px solid #D99A61;
+	padding: 10px 20px;
+	text-decoration: none;
+	font-size: 11px;
+	letter-spacing: 1px;
+}
+
+/* HERO SECTION */
+
+.hero {
+	background-color: #101D32;
+	color: #F4F0E7;
+	min-height: 570px;
+	padding: 100px 10% 50px;
+}
+
+.eyebrow {
+	color: #D99A61;
+	font-size: 11px;
+	letter-spacing: 3px;
+	margin-bottom: 35px;
+}
+
+.eyebrow span {
+	display: block;
+	margin-top: 5px;
+}
+
+.hero h1 {
+	font-family: Georgia, serif;
+	font-size: 76px;
+	font-weight: normal;
+	line-height: 1.08;
+	letter-spacing: -2px;
+}
+
+.hero h1 span {
+	color: #D99A61;
+	font-style: italic;
+}
+
+.hero-description {
+	color: #D3D5DA;
+	max-width: 480px;
+	margin-top: 25px;
+	font-size: 15px;
+}
+
+.hero-buttons {
+	margin-top: 35px;
+}
+
+.primary-button {
+	display: inline-block;
+	background-color: #D77B43;
+	color: white;
+	padding: 15px 23px;
+	text-decoration: none;
+	font-size: 11px;
+	letter-spacing: 1px;
+	margin-right: 12px;
+}
+
+.secondary-button {
+	display: inline-block;
+	color: #F4F0E7;
+	border: 1px solid #777F8C;
+	padding: 14px 20px;
+	text-decoration: none;
+	font-size: 11px;
+	letter-spacing: 1px;
+}
+
+.hero-footer {
+	margin-top: 75px;
+	color: #D99A61;
+	font-size: 10px;
+	letter-spacing: 4px;
+}
+
+/* GENERAL SECTIONS */
+
+.about,
+.committees,
+.secretariat,
+.register {
+	padding: 90px 10%;
+}
+
+.section-label {
+	color: #B66B40;
+	font-size: 11px;
+	letter-spacing: 3px;
+	margin-bottom: 25px;
+}
+
+.about h2,
+.committees h2,
+.secretariat h2,
+.register h2 {
+	font-family: Georgia, serif;
+	font-size: 43px;
+	font-weight: normal;
+	line-height: 1.2;
+	margin-bottom: 25px;
+}
+
+.about p:not(.section-label),
+.committees p:not(.section-label),
+.secretariat p:not(.section-label),
+.register p:not(.section-label) {
+	max-width: 650px;
+	color: #62636A;
+	font-size: 15px;
+}
+
+/* SECTION BACKGROUNDS */
+
+.committees {
+	background-color: #E9E3D8;
+}
+
+.secretariat {
+	background-color: #F4F0E7;
+}
+
+.register {
+	background-color: #DCE0E1;
+}
+
+/* FOOTER */
+
+footer {
+	background-color: #101D32;
+	color: #F4F0E7;
+	padding: 55px 10%;
+}
+
+footer h2 {
+	font-family: Georgia, serif;
+	font-size: 35px;
+	margin-bottom: 12px;
+}
+
+footer p {
+	color: #BFC4CC;
+	font-size: 12px;
+	margin-top: 10px;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media screen and (max-width: 768px) {
+
+header {
+	padding: 20px 5%;
+}
+
+.navbar {
+	flex-wrap: wrap;
+	gap: 20px;
+}
+
+.nav-links {
+	flex-wrap: wrap;
+	gap: 15px;
+}
+
+.hero {
+	padding: 75px 7% 45px;
+}
+
+.hero h1 {
+	font-size: 46px;
+}
+
+.about,
+.committees,
+.secretariat,
+.register {
+	padding: 65px 7%;
+}
+
+.about h2,
+.committees h2,
+.secretariat h2,
+.register h2 {
+	font-size: 32px;
+   }
+}
+
