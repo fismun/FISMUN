@@ -10,7 +10,8 @@ document.addEventListener("DOMContentLoaded", function () {
     discoverButton.addEventListener("click", function (event) {
 
         event.preventDefault();
-
+        
+document.body.classList.remove("landing-page");
 
         setTimeout(function () {
             aboutSection.scrollIntoView({
