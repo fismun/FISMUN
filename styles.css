@@ -1,489 +1,284 @@
-﻿/* =========================================
-   FISMUN 2027 — OFFICIAL WEBSITE
-   NAVY / IVORY / GOLD / BURNT ORANGE
-========================================= */
+/* =================================
+FISMUN — OFFICIAL WEBSITE
+BRAND: NAVY / IVORY / ORANGE
+================================= */
 
 * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
 }
 
 html {
-    scroll-behavior: smooth;
+	scroll-behavior: smooth;
 }
 
 body {
-    font-family: Arial, sans-serif;
-    background-color: #F4F0E7;
-    color: #17243A;
-    line-height: 1.7;
+	font-family: Arial, sans-serif;
+	background-color: #F4F0E7;
+	color: #17243A;
+	line-height: 1.7;
 }
 
-section {
-    scroll-margin-top: 30px;
-}
-
-/* =========================================
-   NAVIGATION
-========================================= */
+/* NAVIGATION */
 
 header {
-    background-color: #101D32;
-    padding: 22px 7%;
+	background-color: #101D32;
+	padding: 22px 7%;
 }
 
 .navbar {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
 }
 
 .logo {
-    font-family: Georgia, serif;
-    font-size: 30px;
-    font-weight: bold;
-    color: #F4F0E7;
-    text-decoration: none;
-    letter-spacing: 2px;
+	font-family: Georgia, serif;
+	font-size: 30px;
+	font-weight: bold;
+	color: #F4F0E7;
+	text-decoration: none;
+	letter-spacing: 2px;
 }
 
 .logo span,
 footer h2 span {
-    color: #D77B43;
+	color: #D77B43;
 }
 
 .nav-links {
-    display: flex;
-    list-style: none;
-    gap: 30px;
+	display: flex;
+	list-style: none;
+	gap: 30px;
 }
 
 .nav-links a {
-    color: #F4F0E7;
-    text-decoration: none;
-    font-size: 11px;
-    letter-spacing: 1px;
-    text-transform: uppercase;
-    transition: color 0.2s ease;
+	color: #F4F0E7;
+	text-decoration: none;
+	font-size: 12px;
+	letter-spacing: 1px;
+	text-transform: uppercase;
 }
 
 .nav-links a:hover {
-    color: #D99A61;
+	color: #D99A61;
 }
 
-/* =========================================
-   HERO SECTION
-========================================= */
+.nav-button {
+	color: #F4F0E7;
+	border: 1px solid #D99A61;
+	padding: 10px 20px;
+	text-decoration: none;
+	font-size: 11px;
+	letter-spacing: 1px;
+}
+
+/* HERO SECTION */
 
 .hero {
-    background-color: #101D32;
-    color: #F4F0E7;
-    text-align: center;
-    padding: 75px 20px 90px;
-    min-height: 650px;
-}
-
-.hero-logo {
-    width: 190px;
-    max-width: 65%;
-    display: block;
-    margin: 0 auto 30px;
+	background-color: #101D32;
+	color: #F4F0E7;
+	min-height: 570px;
+	padding: 100px 10% 50px;
 }
 
 .eyebrow {
-    color: #D7B78A;
-    font-size: 11px;
-    letter-spacing: 3px;
-    margin-bottom: 15px;
+	color: #D99A61;
+	font-size: 11px;
+	letter-spacing: 3px;
+	margin-bottom: 35px;
 }
 
-.theme-label {
-    color: #D7B78A;
-    font-size: 11px;
-    letter-spacing: 3px;
-    margin-top: 40px;
+.eyebrow span {
+	display: block;
+	margin-top: 5px;
 }
 
 .hero h1 {
-    font-family: Georgia, serif;
-    font-size: 62px;
-    line-height: 1.15;
-    max-width: 900px;
-    margin: 20px auto;
-    font-weight: normal;
-    letter-spacing: -1px;
+	font-family: Georgia, serif;
+	font-size: 76px;
+	font-weight: normal;
+	line-height: 1.08;
+	letter-spacing: -2px;
 }
 
 .hero h1 span {
-    display: block;
-    color: #D7B78A;
-    font-style: italic;
+	color: #D99A61;
+	font-style: italic;
 }
 
 .hero-description {
-    max-width: 580px;
-    margin: 25px auto;
-    line-height: 1.8;
-    color: #D8DCE2;
-    font-size: 15px;
+	color: #D3D5DA;
+	max-width: 480px;
+	margin-top: 25px;
+	font-size: 15px;
 }
 
-.hero-date {
-    color: #D7B78A;
-    letter-spacing: 4px;
-    font-size: 13px;
-    margin-top: 35px;
+.hero-buttons {
+	margin-top: 35px;
 }
 
-.hero-location {
-    color: #BFC4CC;
-    font-size: 10px;
-    letter-spacing: 2px;
-    margin: 8px 0 30px;
+.primary-button {
+	display: inline-block;
+	background-color: #D77B43;
+	color: white;
+	padding: 15px 23px;
+	text-decoration: none;
+	font-size: 11px;
+	letter-spacing: 1px;
+	margin-right: 12px;
 }
 
-.hero-button {
-    display: inline-block;
-    border: 1px solid #D7B78A;
-    color: #D7B78A;
-    padding: 15px 28px;
-    text-decoration: none;
-    letter-spacing: 2px;
-    font-size: 11px;
-    transition: all 0.25s ease;
+.secondary-button {
+	display: inline-block;
+	color: #F4F0E7;
+	border: 1px solid #777F8C;
+	padding: 14px 20px;
+	text-decoration: none;
+	font-size: 11px;
+	letter-spacing: 1px;
 }
 
-.hero-button:hover {
-    background-color: #D7B78A;
-    color: #101D32;
+.hero-footer {
+	margin-top: 75px;
+	color: #D99A61;
+	font-size: 10px;
+	letter-spacing: 4px;
 }
 
-/* =========================================
-   GENERAL SECTION STYLING
-========================================= */
+/* GENERAL SECTIONS */
 
 .about,
-.mun-introduction,
-.conference-theme,
 .committees,
 .secretariat,
 .register {
-    padding: 100px 10%;
+	padding: 90px 10%;
 }
 
 .section-label {
-    color: #B66B40;
-    font-size: 11px;
-    letter-spacing: 3px;
-    margin-bottom: 25px;
+	color: #B66B40;
+	font-size: 11px;
+	letter-spacing: 3px;
+	margin-bottom: 25px;
 }
 
 .about h2,
-.mun-introduction h2,
-.conference-theme h2,
 .committees h2,
 .secretariat h2,
 .register h2 {
-    font-family: Georgia, serif;
-    font-size: 44px;
-    font-weight: normal;
-    line-height: 1.2;
-    margin-bottom: 25px;
+	font-family: Georgia, serif;
+	font-size: 43px;
+	font-weight: normal;
+	line-height: 1.2;
+	margin-bottom: 25px;
 }
 
 .about p:not(.section-label),
-.mun-introduction p:not(.section-label),
-.conference-theme p:not(.section-label),
 .committees p:not(.section-label),
 .secretariat p:not(.section-label),
 .register p:not(.section-label) {
-    max-width: 680px;
-    color: #62636A;
-    font-size: 15px;
-    margin-bottom: 15px;
+	max-width: 650px;
+	color: #62636A;
+	font-size: 15px;
 }
 
-/* =========================================
-   ABOUT FISMUN
-========================================= */
-
-.about {
-    background-color: #F4F0E7;
-}
-
-/* =========================================
-   UNDERSTANDING MUN
-========================================= */
-
-.mun-introduction {
-    background-color: #E9E3D8;
-}
-
-.mun-introduction h2 {
-    max-width: 650px;
-}
-
-/* =========================================
-   CONFERENCE THEME
-========================================= */
-
-.conference-theme {
-    background-color: #101D32;
-    color: #F4F0E7;
-}
-
-.conference-theme .section-label {
-    color: #D7B78A;
-}
-
-.conference-theme h2 {
-    color: #F4F0E7;
-}
-
-.conference-theme p:not(.section-label) {
-    color: #C7CBD2;
-}
-
-/* VUCA GRID */
-
-.vuca-grid {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 18px;
-    margin-top: 55px;
-}
-
-.vuca-item {
-    border-top: 1px solid #A88D69;
-    padding: 25px 15px 15px 0;
-}
-
-.vuca-item h3 {
-    font-family: Georgia, serif;
-    font-size: 48px;
-    font-weight: normal;
-    color: #D7B78A;
-    line-height: 1.2;
-}
-
-.vuca-item h4 {
-    color: #F4F0E7;
-    font-family: Georgia, serif;
-    font-size: 19px;
-    font-weight: normal;
-    margin: 12px 0;
-}
-
-.vuca-item p {
-    color: #C7CBD2;
-    font-size: 12px;
-    line-height: 1.7;
-}
-
-/* =========================================
-   COMMITTEES
-========================================= */
+/* SECTION BACKGROUNDS */
 
 .committees {
-    background-color: #E9E3D8;
+	background-color: #E9E3D8;
 }
-
-/* =========================================
-   SECRETARIAT
-========================================= */
 
 .secretariat {
-    background-color: #F4F0E7;
+	background-color: #F4F0E7;
 }
-
-.leadership-group {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 14px;
-    align-items: stretch;
-    margin-top: 45px;
-}
-
-.leadership-group h3 {
-    grid-column: 1 / -1;
-    font-family: Georgia, serif;
-    font-size: 11px;
-    font-weight: normal;
-    letter-spacing: 2px;
-    text-transform: uppercase;
-    color: #B66B40;
-    border-bottom: 1px solid #C9C2B5;
-    padding-bottom: 12px;
-    margin-top: 35px;
-    margin-bottom: 5px;
-}
-
-.leader {
-    min-height: auto;
-    padding: 20px 24px;
-    background-color: #EEE9DF;
-    border-left: 2px solid #C47B4B;
-    transition: background 0.2s ease;
-}
-
-.leader:hover {
-    background-color: #E5DCCE;
-}
-
-.leader h4 {
-    font-family: Georgia, serif;
-    font-size: 22px;
-    font-weight: normal;
-    color: #17243A;
-    margin-bottom: 4px;
-}
-
-.leader p {
-    font-size: 12px;
-    color: #A66B43;
-    letter-spacing: 0.5px;
-}
-
-/* =========================================
-   REGISTRATION
-========================================= */
 
 .register {
-    background-color: #DCE0E1;
+	background-color: #DCE0E1;
 }
 
-/* =========================================
-   FOOTER
-========================================= */
+/* FOOTER */
 
 footer {
-    background-color: #101D32;
-    color: #F4F0E7;
-    padding: 55px 10%;
+	background-color: #101D32;
+	color: #F4F0E7;
+	padding: 55px 10%;
 }
 
 footer h2 {
-    font-family: Georgia, serif;
-    font-size: 35px;
-    margin-bottom: 12px;
+	font-family: Georgia, serif;
+	font-size: 35px;
+	margin-bottom: 12px;
 }
 
 footer p {
-    color: #BFC4CC;
-    font-size: 12px;
-    margin-top: 10px;
+	color: #BFC4CC;
+	font-size: 12px;
+	margin-top: 10px;
 }
 
-/* =========================================
-   TABLET RESPONSIVENESS
-========================================= */
+/* MOBILE RESPONSIVENESS */
 
-@media screen and (max-width: 900px) {
+@media screen and (max-width: 768px) {
 
-    .hero h1 {
-        font-size: 50px;
-    }
-
-    .vuca-grid {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-    .about,
-    .mun-introduction,
-    .conference-theme,
-    .committees,
-    .secretariat,
-    .register {
-        padding: 75px 7%;
-    }
-
+header {
+	padding: 20px 5%;
 }
 
-/* =========================================
-   MOBILE RESPONSIVENESS
-========================================= */
+.navbar {
+	flex-wrap: wrap;
+	gap: 20px;
+}
 
-@media screen and (max-width: 600px) {
+.nav-links {
+	flex-wrap: wrap;
+	gap: 15px;
+}
 
-    header {
-        padding: 20px 5%;
-    }
+.hero {
+	padding: 75px 7% 45px;
+}
 
-    .navbar {
-        flex-wrap: wrap;
-        gap: 20px;
-    }
+.hero h1 {
+	font-size: 46px;
+}
 
-    .nav-links {
-        flex-wrap: wrap;
-        gap: 15px;
-    }
+.about,
+.committees,
+.secretariat,
+.register {
+	padding: 65px 7%;
+}
 
-    .nav-links a {
-        font-size: 10px;
-    }
+.about h2,
+.committees h2,
+.secretariat h2,
+.register h2 {
+	font-size: 32px;
+   }
+}
+/* =================================
+   FISMUN OPENING SCREEN
+================================= */
 
-    .hero {
-        padding: 65px 7% 70px;
-        min-height: auto;
-    }
+body.landing-page {
+    height: 100vh;
+    overflow: hidden;
+}
 
-    .hero h1 {
-        font-size: 36px;
-    }
+body.landing-page header,
+body.landing-page main > section:not(.hero),
+body.landing-page footer {
+    display: none;
+}
 
-    .hero-logo {
-        width: 150px;
-    }
-
-    .eyebrow {
-        font-size: 9px;
-        letter-spacing: 2px;
-    }
-
-    .hero-location {
-        font-size: 9px;
-        line-height: 1.8;
-    }
-
-    .about,
-    .mun-introduction,
-    .conference-theme,
-    .committees,
-    .secretariat,
-    .register {
-        padding: 65px 7%;
-    }
-
-    .about h2,
-    .mun-introduction h2,
-    .conference-theme h2,
-    .committees h2,
-    .secretariat h2,
-    .register h2 {
-        font-size: 32px;
-    }
-
-    .vuca-grid {
-        grid-template-columns: 1fr 1fr;
-        gap: 25px 15px;
-    }
-
-    .vuca-item h3 {
-        font-size: 38px;
-    }
-
-    .leadership-group {
-        grid-template-columns: 1fr;
-    }
-
-    .leadership-group h3 {
-        grid-column: 1;
-    }
-
-    footer {
-        padding: 45px 7%;
-    }
-
+body.landing-page .hero {
+    min-height: 100vh;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 35px 7%;
 }
