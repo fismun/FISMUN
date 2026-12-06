@@ -815,3 +815,184 @@ body.site-entered .welcome-screen {
         text-align: left;
     }
 }
+/* =========================================
+   INDIVIDUAL COMMITTEE PAGES
+========================================= */
+
+.committee-hero {
+    background: var(--navy);
+    color: var(--ivory);
+    min-height: 520px;
+    display: flex;
+    align-items: center;
+    padding: 90px 10%;
+}
+
+.committee-page-content {
+    max-width: 850px;
+}
+
+.committee-page-content .section-eyebrow {
+    color: var(--gold);
+}
+
+.committee-acronym {
+    color: var(--gold);
+    font-size: 12px;
+    letter-spacing: 4px;
+    margin-bottom: 15px;
+}
+
+.committee-hero h1 {
+    font-family: Georgia, serif;
+    font-size: clamp(38px, 6vw, 65px);
+    font-weight: normal;
+    line-height: 1.2;
+}
+
+.committee-hero h1 span {
+    display: block;
+    color: var(--gold);
+    font-style: italic;
+}
+
+.committee-page-content > p:not(.section-eyebrow):not(.committee-acronym) {
+    max-width: 600px;
+    color: #D3D5DA;
+    font-size: 14px;
+    margin-top: 22px;
+}
+
+.committee-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px 30px;
+    margin-top: 30px;
+    color: var(--gold);
+    font-size: 10px;
+    letter-spacing: 1.5px;
+}
+
+.committee-overview {
+    background: var(--ivory);
+}
+
+.committee-overview h2,
+.committee-mandate h2,
+.committee-agenda h2,
+.committee-resources h2,
+.committee-chairs h2 {
+    font-family: Georgia, serif;
+    color: var(--navy);
+    font-size: clamp(30px, 4vw, 45px);
+    font-weight: normal;
+    margin-bottom: 25px;
+}
+
+.committee-overview > p:not(.section-eyebrow),
+.committee-chairs > p:not(.section-eyebrow) {
+    max-width: 750px;
+    color: var(--muted);
+    font-size: 14px;
+    margin-bottom: 18px;
+}
+
+.committee-mandate {
+    background: #E9E3D8;
+}
+
+.mandate-grid,
+.resource-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    margin-top: 35px;
+}
+
+.mandate-card,
+.resource-card {
+    background: var(--ivory);
+    padding: 27px;
+    border-top: 3px solid var(--gold);
+}
+
+.mandate-card span {
+    color: #A9683E;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.mandate-card h3,
+.resource-card h3 {
+    color: var(--navy);
+    font-family: Georgia, serif;
+    font-size: 20px;
+    font-weight: normal;
+    margin: 15px 0 10px;
+}
+
+.mandate-card p,
+.resource-card p {
+    color: var(--muted);
+    font-size: 12px;
+}
+
+.committee-agenda {
+    background: var(--ivory);
+}
+
+.announcement-panel {
+    background: var(--navy);
+    color: var(--ivory);
+    padding: 35px;
+    max-width: 700px;
+    border-left: 4px solid var(--orange);
+}
+
+.announcement-panel span {
+    color: var(--gold);
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.announcement-panel h3 {
+    font-family: Georgia, serif;
+    font-size: 25px;
+    font-weight: normal;
+    margin: 15px 0;
+}
+
+.announcement-panel p {
+    color: #C8CDD5;
+    font-size: 13px;
+}
+
+.committee-resources {
+    background: #E9E3D8;
+}
+
+.committee-chairs {
+    background: var(--ivory);
+}
+
+.committee-page .footer-bottom a {
+    color: var(--gold);
+    font-size: 10px;
+}
+
+@media (max-width: 600px) {
+    .committee-hero {
+        min-height: 480px;
+        padding: 75px 7%;
+    }
+
+    .mandate-grid,
+    .resource-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .committee-meta {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
