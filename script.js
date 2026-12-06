@@ -1,24 +1,22 @@
 document.addEventListener("DOMContentLoaded", function () {
 
-    const discoverButton = document.querySelector(".hero-button");
-    const aboutSection = document.querySelector("#about");
+    const enterButton = document.getElementById("enterButton");
 
-    if (!discoverButton || !aboutSection) {
-        return;
+    const welcomeScreen = document.getElementById("welcome");
+
+    if (enterButton && welcomeScreen) {
+
+        enterButton.addEventListener("click", function () {
+
+            document.body.classList.add("site-entered");
+
+            window.scrollTo({
+                top: 0,
+                behavior: "instant"
+            });
+
+        });
+
     }
 
-    discoverButton.addEventListener("click", function (event) {
-
-        event.preventDefault();
-        
-document.body.classList.remove("landing-page");
-
-        setTimeout(function () {
-            aboutSection.scrollIntoView({
-                behavior: "smooth"
-            });
-        }, 100);
-
-    });
-
-});﻿
+});
