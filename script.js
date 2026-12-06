@@ -11,7 +11,6 @@ document.addEventListener("DOMContentLoaded", function () {
 
         event.preventDefault();
 
-        document.body.classList.remove("landing-page");
 
         setTimeout(function () {
             aboutSection.scrollIntoView({
