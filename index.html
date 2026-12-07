@@ -1,19 +1,85 @@
-<!DOCTYPE html>
 
+<!DOCTYPE html>
 <html lang="en">
 
 <head>
-
     <meta charset="UTF-8">
-
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <meta name="description" content="FISMUN 2027 — Feza International School Model United Nations. Everyday Diplomacy in a VUCA Era.">
-
     <title>FISMUN 2027 | Feza International School</title>
-
     <link rel="stylesheet" href="styles.css">
 
+    <style>
+        /* FISMUN COUNTDOWN */
+        .countdown-section {
+            padding: 58px 8%;
+            background: #101D32;
+            text-align: center;
+            border-bottom: 1px solid #344158;
+        }
+
+        .countdown-section .section-eyebrow {
+            color: #D7B78A;
+            letter-spacing: 3px;
+            font-size: 11px;
+            margin-bottom: 12px;
+        }
+
+        .countdown-section h2 {
+            color: #F4F0E7;
+            font-family: Georgia, serif;
+            font-size: clamp(25px, 4vw, 38px);
+            font-weight: normal;
+            margin-bottom: 26px;
+        }
+
+        .countdown-grid {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 110px));
+            justify-content: center;
+            gap: 14px;
+        }
+
+        .countdown-unit {
+            padding: 18px 10px 15px;
+            background: #1D304B;
+            border: 1px solid #344158;
+        }
+
+        .countdown-number {
+            display: block;
+            color: #F4F0E7;
+            font-family: Georgia, serif;
+            font-size: clamp(29px, 5vw, 42px);
+            line-height: 1.15;
+            font-variant-numeric: tabular-nums;
+        }
+
+        .countdown-label {
+            display: block;
+            color: #D7B78A;
+            font-size: 9px;
+            letter-spacing: 2px;
+            margin-top: 8px;
+        }
+
+        .countdown-date {
+            color: #AEB8C7;
+            font-size: 11px;
+            letter-spacing: 2px;
+            margin-top: 22px;
+        }
+
+        @media (max-width: 520px) {
+            .countdown-section {
+                padding: 45px 6%;
+            }
+
+            .countdown-grid {
+                grid-template-columns: repeat(2, minmax(0, 110px));
+            }
+        }
+    </style>
 </head>
 
 <body>
@@ -27,13 +93,9 @@
             <p class="welcome-school">FEZA INTERNATIONAL SCHOOL</p>
 
             <img
-
                 src="fismun-logo.jpeg"
-
                 alt="FISMUN Official Logo"
-
                 class="welcome-logo"
-
             >
 
             <p class="welcome-eyebrow">THE INAUGURAL CONFERENCE</p>
@@ -43,29 +105,21 @@
             <h2>EVERYDAY DIPLOMACY<br>IN A VUCA ERA</h2>
 
             <p class="welcome-date">
-
                 9 — 10 JANUARY 2027
-
             </p>
 
             <p class="welcome-location">
-
                 FEZA INTERNATIONAL SCHOOL · DAR ES SALAAM, TANZANIA
-
             </p>
 
             <button class="enter-button" id="enterButton">
-
                 ENTER FISMUN <span>→</span>
-
             </button>
 
         </div>
 
         <p class="welcome-footer">
-
             VOLATILITY · UNCERTAINTY · COMPLEXITY · AMBIGUITY
-
         </p>
 
     </div>
@@ -74,33 +128,31 @@
 
     <div class="main-website" id="mainWebsite">
 
-       
-<!-- NAVIGATION -->
+        <!-- NAVIGATION -->
 
-<header class="site-header">
-    <nav class="navbar">
+        <header class="site-header">
+            <nav class="navbar">
 
-        <a href="#home" class="brand">
-            FISMUN<span>.</span>
-            <small>2027</small>
-        </a>
+                <a href="#home" class="brand">
+                    FISMUN<span>.</span>
+                    <small>2027</small>
+                </a>
 
-        <ul class="nav-links">
-            <li><a href="#home">Home</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#theme">Theme</a></li>
-            <li><a href="#committees">Committees</a></li>
-            <li><a href="#secretariat">Secretariat</a></li>
-            <li><a href="delegate-hub.html">Delegate Hub</a></li>
-        </ul>
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#theme">Theme</a></li>
+                    <li><a href="#committees">Committees</a></li>
+                    <li><a href="#secretariat">Secretariat</a></li>
+                    <li><a href="delegate-hub.html">Delegate Hub</a></li>
+                </ul>
 
-        <a href="#registration" class="nav-button">
-            CONFERENCE INFO
-        </a>
+                <a href="#registration" class="nav-button">
+                    CONFERENCE INFO
+                </a>
 
-    </nav>
-</header>
-
+            </nav>
+        </header>
 
         <main>
 
@@ -111,52 +163,74 @@
                 <div class="hero-content">
 
                     <p class="section-eyebrow">
-
                         FEZA INTERNATIONAL SCHOOL MODEL UNITED NATIONS
-
                     </p>
 
                     <p class="theme-label">
-
                         THE 2027 CONFERENCE THEME
-
                     </p>
 
                     <h1>
-
                         EVERYDAY DIPLOMACY
-
                         <span>IN A VUCA ERA.</span>
-
                     </h1>
 
                     <p class="hero-description">
-
                         Navigating volatility, responding to uncertainty
-
                         and shaping resilient solutions for an
-
                         unpredictable world.
-
                     </p>
 
                     <div class="hero-details">
-
                         <span>9 — 10 JANUARY 2027</span>
-
                         <span>FEZA INTERNATIONAL SCHOOL · DAR ES SALAAM</span>
-
                     </div>
 
                     <a href="#about" class="hero-button">
-
                         DISCOVER FISMUN →
-
                     </a>
 
                 </div>
 
                 <div class="hero-number">01 / 07</div>
+
+            </section>
+
+            <!-- FISMUN COUNTDOWN -->
+
+            <section class="countdown-section" aria-label="Countdown to FISMUN 2027">
+
+                <p class="section-eyebrow">THE INAUGURAL CONFERENCE</p>
+
+                <h2>The countdown to FISMUN 2027.</h2>
+
+                <div class="countdown-grid" id="fismunCountdown">
+
+                    <div class="countdown-unit">
+                        <span class="countdown-number" id="countdownDays">--</span>
+                        <span class="countdown-label">DAYS</span>
+                    </div>
+
+                    <div class="countdown-unit">
+                        <span class="countdown-number" id="countdownHours">--</span>
+                        <span class="countdown-label">HOURS</span>
+                    </div>
+
+                    <div class="countdown-unit">
+                        <span class="countdown-number" id="countdownMinutes">--</span>
+                        <span class="countdown-label">MINUTES</span>
+                    </div>
+
+                    <div class="countdown-unit">
+                        <span class="countdown-number" id="countdownSeconds">--</span>
+                        <span class="countdown-label">SECONDS</span>
+                    </div>
+
+                </div>
+
+                <p class="countdown-date">
+                    9 — 10 JANUARY 2027 · DAR ES SALAAM, TANZANIA
+                </p>
 
             </section>
 
@@ -169,39 +243,25 @@
                 <div class="about-grid">
 
                     <h2>
-
                         A platform for
-
                         <span>ideas, dialogue</span>
-
                         and diplomacy.
-
                     </h2>
 
                     <div class="about-text">
 
                         <p>
-
                             Feza International School Model United Nations
-
                             (FISMUN) is an inter-school conference that
-
                             brings students together to explore global
-
                             challenges through diplomacy, negotiation
-
                             and collaboration.
-
                         </p>
 
                         <p>
-
                             Delegates represent different perspectives,
-
                             engage in meaningful debate and work towards
-
                             practical solutions to international issues.
-
                         </p>
 
                     </div>
@@ -217,63 +277,40 @@
                 <p class="section-eyebrow">02 — THE 2027 THEME</p>
 
                 <h2>
-
                     Everyday Diplomacy
-
                     <span>in a VUCA Era.</span>
-
                 </h2>
 
                 <p class="theme-introduction">
-
                     Understanding a world shaped by constant change
-
                     requires more than traditional approaches.
-
                     It requires thoughtful, adaptable and resilient diplomacy.
-
                 </p>
 
                 <div class="vuca-grid">
 
                     <div class="vuca-item">
-
                         <span>V</span>
-
                         <h3>Volatility</h3>
-
                         <p>Understanding rapid and unpredictable change.</p>
-
                     </div>
 
                     <div class="vuca-item">
-
                         <span>U</span>
-
                         <h3>Uncertainty</h3>
-
                         <p>Making informed decisions with incomplete information.</p>
-
                     </div>
 
                     <div class="vuca-item">
-
                         <span>C</span>
-
                         <h3>Complexity</h3>
-
                         <p>Recognising the connections between global challenges.</p>
-
                     </div>
 
                     <div class="vuca-item">
-
                         <span>A</span>
-
                         <h3>Ambiguity</h3>
-
                         <p>Responding to situations with unclear outcomes.</p>
-
                     </div>
 
                 </div>
@@ -291,11 +328,8 @@
                     <h2>Enter the world of diplomacy.</h2>
 
                     <p>
-
                         Seven committees. Diverse perspectives.
-
                         One shared platform for meaningful debate.
-
                     </p>
 
                 </div>
@@ -303,87 +337,52 @@
                 <div class="committee-grid">
 
                     <a href="unhrc.html" class="committee-card">
-
                         <span class="committee-number">01</span>
-
                         <h3>UNHRC</h3>
-
                         <p>United Nations Human Rights Council</p>
-
                         <span class="card-link">EXPLORE COMMITTEE ↗</span>
-
                     </a>
 
                     <a href="ecofin.html" class="committee-card">
-
                         <span class="committee-number">02</span>
-
                         <h3>ECOFIN</h3>
-
                         <p>Economic and Financial Committee</p>
-
                         <span class="card-link">EXPLORE COMMITTEE ↗</span>
-
                     </a>
 
                     <a href="ecosoc.html" class="committee-card">
-
                         <span class="committee-number">03</span>
-
                         <h3>ECOSOC</h3>
-
                         <p>Economic and Social Council</p>
-
                         <span class="card-link">EXPLORE COMMITTEE ↗</span>
-
                     </a>
 
                     <a href="evc.html" class="committee-card">
-
                         <span class="committee-number">04</span>
-
                         <h3>EVC</h3>
-
                         <p>Environmental Committee</p>
-
                         <span class="card-link">EXPLORE COMMITTEE ↗</span>
-
                     </a>
 
                     <a href="pc.html" class="committee-card">
-
                         <span class="committee-number">05</span>
-
                         <h3>PC</h3>
-
                         <p>Political Committee</p>
-
                         <span class="card-link">EXPLORE COMMITTEE ↗</span>
-
                     </a>
 
                     <a href="unsc.html" class="committee-card">
-
                         <span class="committee-number">06</span>
-
                         <h3>UNSC</h3>
-
                         <p>United Nations Security Council</p>
-
                         <span class="card-link">EXPLORE COMMITTEE ↗</span>
-
                     </a>
 
                     <a href="au.html" class="committee-card">
-
                         <span class="committee-number">07</span>
-
                         <h3>AU</h3>
-
                         <p>African Union</p>
-
                         <span class="card-link">EXPLORE COMMITTEE ↗</span>
-
                     </a>
 
                 </div>
@@ -399,81 +398,51 @@
                 <h2>Meet the team behind FISMUN.</h2>
 
                 <p class="secretariat-intro">
-
                     The Secretariat is responsible for bringing the
-
                     conference together and ensuring a meaningful
-
                     experience for every participant.
-
                 </p>
 
                 <div class="secretariat-grid">
 
                     <div class="secretariat-card">
-
                         <span>FACULTY ADVISOR</span>
-
                         <h3>Ms. Shemeez Wilson</h3>
-
                         <p>Director of MUN Club</p>
-
                     </div>
 
                     <div class="secretariat-card">
-
                         <span>SECRETARY-GENERAL</span>
-
                         <h3>Imran Mshale</h3>
-
                     </div>
 
                     <div class="secretariat-card">
-
                         <span>DEPUTY SECRETARIES-GENERAL</span>
-
                         <h3>Aisha Kessy</h3>
-
                         <h3>Jayden Andrew</h3>
-
                     </div>
 
                     <div class="secretariat-card">
-
                         <span>LOGISTICS</span>
-
                         <h3>Johan Chacha</h3>
-
                         <h3>Maya Gawany</h3>
-
                     </div>
 
                     <div class="secretariat-card">
-
                         <span>DELEGATE AFFAIRS</span>
-
                         <h3>Careen Aubrey</h3>
-
                         <h3>Whitney Njeru</h3>
-
                     </div>
 
                     <div class="secretariat-card">
-
                         <span>TREASURER</span>
-
                         <h3>Tanissa Qadue</h3>
-
                     </div>
 
                     <div class="secretariat-card">
-
                         <span>MEDIA & PR</span>
-
                         <h3>Christina Imani</h3>
-
                         <h3>Janice Mutessi</h3>
-
                     </div>
 
                 </div>
@@ -489,27 +458,18 @@
                 <h2>Be part of the conversation.</h2>
 
                 <p>
-
                     Join us at Feza International School for two days
-
                     of diplomacy, debate and collaboration.
-
                 </p>
 
                 <div class="registration-details">
-
                     <p><strong>DATES</strong> 9–10 January 2027</p>
-
                     <p><strong>VENUE</strong> Feza International School</p>
-
                     <p><strong>LOCATION</strong> Dar es Salaam, Tanzania</p>
-
                 </div>
 
                 <p class="registration-note">
-
                     Registration information will be shared with invited schools.
-
                 </p>
 
             </section>
@@ -523,41 +483,71 @@
             <div class="footer-main">
 
                 <div>
-
                     <h2>FISMUN<span>.</span></h2>
-
                     <p>Everyday Diplomacy in a VUCA Era.</p>
-
                 </div>
 
                 <div class="footer-info">
-
                     <p>9–10 JANUARY 2027</p>
-
                     <p>FEZA INTERNATIONAL SCHOOL</p>
-
                     <p>DAR ES SALAAM, TANZANIA</p>
-
                 </div>
 
             </div>
 
             <div class="footer-bottom">
-
                 <p>© 2027 FISMUN. ALL RIGHTS RESERVED.</p>
-
                 <p>FEZA INTERNATIONAL SCHOOL MODEL UNITED NATIONS</p>
-
             </div>
 
         </footer>
 
     </div>
 
-    <!-- JAVASCRIPT -->
+    <!-- COUNTDOWN JAVASCRIPT -->
+
+    <script>
+        // Counts down to 9 January 2027 at midnight, Tanzania time (UTC+3).
+
+        (function () {
+
+            const conferenceStart =
+                new Date("2027-01-09T00:00:00+03:00").getTime();
+
+            const daysEl = document.getElementById("countdownDays");
+            const hoursEl = document.getElementById("countdownHours");
+            const minutesEl = document.getElementById("countdownMinutes");
+            const secondsEl = document.getElementById("countdownSeconds");
+            const section = document.getElementById("fismunCountdown");
+
+            function updateCountdown() {
+
+                const remaining = conferenceStart - Date.now();
+
+                if (remaining <= 0) {
+                    section.innerHTML =
+                        '<p class="countdown-number">FISMUN 2027 IS HERE</p>';
+                    return;
+                }
+
+                const days = Math.floor(remaining / 86400000);
+                const hours = Math.floor((remaining % 86400000) / 3600000);
+                const minutes = Math.floor((remaining % 3600000) / 60000);
+                const seconds = Math.floor((remaining % 60000) / 1000);
+
+                daysEl.textContent = String(days).padStart(2, "0");
+                hoursEl.textContent = String(hours).padStart(2, "0");
+                minutesEl.textContent = String(minutes).padStart(2, "0");
+                secondsEl.textContent = String(seconds).padStart(2, "0");
+            }
+
+            updateCountdown();
+            window.setInterval(updateCountdown, 1000);
+
+        })();
+    </script>
 
     <script src="script.js"></script>
 
 </body>
-
 </html>
