@@ -1,11 +1,9 @@
+
 document.addEventListener("DOMContentLoaded", function () {
 
     const enterButton = document.getElementById("enterButton");
 
-    const welcomeScreen = document.getElementById("welcome");
-
-    if (enterButton && welcomeScreen) {
-
+    if (enterButton) {
         enterButton.addEventListener("click", function () {
 
             document.body.classList.add("site-entered");
@@ -16,7 +14,6 @@ document.addEventListener("DOMContentLoaded", function () {
             });
 
         });
-
     }
 
 });
