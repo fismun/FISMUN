@@ -1,184 +1,438 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>UNSC | FISMUN 2027</title>
     <link rel="stylesheet" href="styles.css">
+
+    <style>
+        .delegate-list {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 12px;
+            margin-top: 25px;
+        }
+
+        .delegate-entry {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 15px;
+            padding: 15px 18px;
+            background: #172943;
+            border: 1px solid #344158;
+        }
+
+        .delegate-entry p {
+            color: #F4F0E7;
+            font-size: 13px;
+        }
+
+        .delegate-entry span {
+            color: #D7B78A;
+            font-size: 11px;
+            text-align: right;
+        }
+
+        .chair-list {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 18px;
+            margin-top: 25px;
+        }
+
+        .chair-card {
+            padding: 25px;
+            background: #172943;
+            border: 1px solid #344158;
+        }
+
+        .chair-card span {
+            color: #D7B78A;
+            font-size: 10px;
+            letter-spacing: 2px;
+        }
+
+        .chair-card h3 {
+            font-family: Georgia, serif;
+            font-size: 23px;
+            font-weight: normal;
+            margin-top: 10px;
+        }
+
+        .topic-card {
+            padding: 25px;
+            margin-top: 18px;
+            background: #172943;
+            border-left: 2px solid #D77B43;
+        }
+
+        .topic-card span {
+            color: #D7B78A;
+            font-size: 11px;
+            letter-spacing: 2px;
+        }
+
+        .topic-card p {
+            color: #F4F0E7;
+            font-size: 15px;
+            margin-top: 12px;
+        }
+
+        @media screen and (max-width: 600px) {
+            .delegate-list,
+            .chair-list {
+                grid-template-columns: 1fr;
+            }
+
+            .delegate-entry {
+                align-items: flex-start;
+                flex-direction: column;
+                gap: 5px;
+            }
+
+            .delegate-entry span {
+                text-align: left;
+            }
+        }
+    </style>
 </head>
 
 <body class="committee-page">
 
-<header class="site-header">
-    <nav class="navbar">
-        <a href="index.html" class="brand">
-            FISMUN<span>.</span>
-            <small>2027</small>
-        </a>
+    <!-- NAVIGATION -->
 
-        <ul class="nav-links">
-            <li><a href="index.html#home">Home</a></li>
-            <li><a href="index.html#about">About</a></li>
-            <li><a href="index.html#committees">Committees</a></li>
-            <li><a href="index.html#secretariat">Secretariat</a></li>
-        </ul>
+    <header class="site-header">
+        <nav class="navbar">
 
-        <a href="index.html#registration" class="nav-button">
-            CONFERENCE INFO
-        </a>
-    </nav>
-</header>
+            <a href="index.html" class="brand">
+                FISMUN<span>.</span>
+                <small>2027</small>
+            </a>
 
-<main>
+            <ul class="nav-links">
+                <li><a href="index.html#home">Home</a></li>
+                <li><a href="index.html#about">About</a></li>
+                <li><a href="index.html#committees">Committees</a></li>
+                <li><a href="index.html#secretariat">Secretariat</a></li>
+            </ul>
 
-    <section class="committee-hero">
-        <div class="committee-page-content">
-            <p class="section-eyebrow">
-                FISMUN 2027 · COMMITTEE DIRECTORY
-            </p>
+            <a href="index.html#registration" class="nav-button">
+                CONFERENCE INFO
+            </a>
 
-            <p class="committee-acronym">UNSC</p>
+        </nav>
+    </header>
 
-            <h1>
-                United Nations
-                <span>Security Council</span>
-            </h1>
+    <main>
+
+        <!-- COMMITTEE INTRODUCTION -->
+
+        <section class="committee-hero">
+
+            <div class="committee-page-content">
+
+                <p class="section-eyebrow">
+                    FISMUN 2027 · COMMITTEE DIRECTORY
+                </p>
+
+                <p class="committee-acronym">UNSC</p>
+
+                <h1>
+                    United Nations
+                    <span>Security Council</span>
+                </h1>
+
+                <p>
+                    A forum for addressing threats to international peace
+                    and security through diplomacy and collective action.
+                </p>
+
+                <div class="committee-meta">
+                    <span>9–10 JANUARY 2027</span>
+                    <span>FEZA INTERNATIONAL SCHOOL</span>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ABOUT -->
+
+        <section class="committee-overview section-padding">
+
+            <p class="section-eyebrow">01 — ABOUT THE COMMITTEE</p>
+
+            <h2>Understanding UNSC.</h2>
 
             <p>
-                A forum for addressing threats to international peace
-                and security through diplomacy and collective action.
+                The United Nations Security Council is responsible for
+                maintaining international peace and security. It provides
+                a platform for member states to discuss international
+                conflicts and threats to global stability.
             </p>
 
-            <div class="committee-meta">
-                <span>9–10 JANUARY 2027</span>
-                <span>FEZA INTERNATIONAL SCHOOL</span>
-            </div>
-        </div>
-    </section>
-
-    <section class="committee-overview section-padding">
-        <p class="section-eyebrow">01 — ABOUT THE COMMITTEE</p>
-        <h2>Understanding UNSC.</h2>
-
-        <p>
-            The United Nations Security Council is responsible for
-            maintaining international peace and security. It provides
-            a platform for member states to discuss international
-            conflicts and threats to global stability.
-        </p>
-
-        <p>
-            Through debate, negotiation and cooperation, the Council
-            considers diplomatic approaches and collective responses
-            to international security challenges.
-        </p>
-    </section>
-
-    <section class="committee-mandate section-padding">
-        <p class="section-eyebrow">02 — THE MANDATE</p>
-        <h2>Areas of responsibility.</h2>
-
-        <div class="mandate-grid">
-
-            <div class="mandate-card">
-                <span>01</span>
-                <h3>International Peace</h3>
-                <p>
-                    Addressing threats to international peace
-                    and security.
-                </p>
-            </div>
-
-            <div class="mandate-card">
-                <span>02</span>
-                <h3>Conflict Resolution</h3>
-                <p>
-                    Exploring diplomatic approaches to international
-                    conflicts and disputes.
-                </p>
-            </div>
-
-            <div class="mandate-card">
-                <span>03</span>
-                <h3>Global Cooperation</h3>
-                <p>
-                    Encouraging cooperation between nations
-                    to maintain international stability.
-                </p>
-            </div>
-
-        </div>
-    </section>
-
-    <section class="committee-agenda section-padding">
-        <p class="section-eyebrow">03 — CONFERENCE AGENDA</p>
-        <h2>Topics of discussion.</h2>
-
-        <div class="announcement-panel">
-            <span>AGENDA UPDATE</span>
-            <h3>Topics to be announced.</h3>
             <p>
-                Official committee topics will be published
-                by the FISMUN Secretariat.
+                Through debate, negotiation and cooperation, the Council
+                considers diplomatic approaches and collective responses
+                to international security challenges.
             </p>
-        </div>
-    </section>
 
-    <section class="committee-resources section-padding">
-        <p class="section-eyebrow">04 — DELEGATE RESOURCES</p>
-        <h2>Prepare for committee.</h2>
+        </section>
 
-        <div class="resource-grid">
+        <!-- MANDATE -->
 
-            <div class="resource-card">
-                <h3>Study Guide</h3>
-                <p>Coming soon.</p>
+        <section class="committee-mandate section-padding">
+
+            <p class="section-eyebrow">02 — THE MANDATE</p>
+
+            <h2>Areas of responsibility.</h2>
+
+            <div class="mandate-grid">
+
+                <div class="mandate-card">
+                    <span>01</span>
+                    <h3>International Peace</h3>
+                    <p>
+                        Addressing threats to international peace
+                        and security.
+                    </p>
+                </div>
+
+                <div class="mandate-card">
+                    <span>02</span>
+                    <h3>Conflict Resolution</h3>
+                    <p>
+                        Exploring diplomatic approaches to international
+                        conflicts and disputes.
+                    </p>
+                </div>
+
+                <div class="mandate-card">
+                    <span>03</span>
+                    <h3>Global Cooperation</h3>
+                    <p>
+                        Encouraging cooperation between nations
+                        to maintain international stability.
+                    </p>
+                </div>
+
             </div>
 
-            <div class="resource-card">
-                <h3>Research Resources</h3>
-                <p>Coming soon.</p>
+        </section>
+
+        <!-- TOPICS -->
+
+        <section class="committee-agenda section-padding">
+
+            <p class="section-eyebrow">03 — CONFERENCE AGENDA</p>
+
+            <h2>Topics of discussion.</h2>
+
+            <div class="topic-card">
+                <span>TOPIC 01</span>
+                <p>
+                    What attribution thresholds, joint naval protections,
+                    and commercial-state protocols can deter
+                    plausible-deniability disruption of global shipping
+                    lanes and internet cables?
+                </p>
             </div>
 
-            <div class="resource-card">
-                <h3>Committee Documents</h3>
-                <p>Coming soon.</p>
+            <div class="topic-card">
+                <span>TOPIC 02</span>
+                <p>
+                    How can the Council safeguard humanitarian corridors
+                    and ceasefire verification when fragmented armed
+                    groups and deepfake disinformation distort
+                    ground realities?
+                </p>
+            </div>
+
+        </section>
+
+        <!-- CHAIRS -->
+
+        <section class="committee-chairs section-padding">
+
+            <p class="section-eyebrow">04 — THE DAIS</p>
+
+            <h2>Meet your chairs.</h2>
+
+            <p>
+                The UNSC committee will be led by the following
+                members of the FISMUN Dais.
+            </p>
+
+            <div class="chair-list">
+
+                <div class="chair-card">
+                    <span>PRESIDENT CHAIR</span>
+                    <h3>Afreen</h3>
+                </div>
+
+                <div class="chair-card">
+                    <span>CO-CHAIR</span>
+                    <h3>Saweera</h3>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- DELEGATE DIRECTORY -->
+
+        <section class="committee-resources section-padding">
+
+            <p class="section-eyebrow">05 — DELEGATE DIRECTORY</p>
+
+            <h2>Meet the delegates.</h2>
+
+            <p>
+                The countries represented in the United Nations
+                Security Council at FISMUN 2027.
+            </p>
+
+            <div class="delegate-list">
+
+                <div class="delegate-entry">
+                    <p>Afifah Vhora</p>
+                    <span>USA</span>
+                </div>
+
+                <div class="delegate-entry">
+                    <p>Alicia Alexandra</p>
+                    <span>China</span>
+                </div>
+
+                <div class="delegate-entry">
+                    <p>Ally Alakrabi</p>
+                    <span>Russian Federation</span>
+                </div>
+
+                <div class="delegate-entry">
+                    <p>Ally Basem</p>
+                    <span>UK</span>
+                </div>
+
+                <div class="delegate-entry">
+                    <p>Ayman Nyanzowa</p>
+                    <span>France</span>
+                </div>
+
+                <div class="delegate-entry">
+                    <p>Daniel Hill (D)</p>
+                    <span>DR Congo</span>
+                </div>
+
+                <div class="delegate-entry">
+                    <p>Francis Shano</p>
+                    <span>Liberia</span>
+                </div>
+
+                <div class="delegate-entry">
+                    <p>Lekshminanda Poyyara Shain - N/V</p>
+                    <span>Bahrain</span>
+                </div>
+
+                <div class="delegate-entry">
+                    <p>Liberty Goloka</p>
+                    <span>Colombia</span>
+                </div>
+
+                <div class="delegate-entry">
+                    <p>Michelle Ono</p>
+                    <span>Latvia</span>
+                </div>
+
+                <div class="delegate-entry">
+                    <p>Muhamed Rayyan Gardee</p>
+                    <span>Denmark</span>
+                </div>
+
+                <div class="delegate-entry">
+                    <p>Nakazael Tenga (D)</p>
+                    <span>Greece</span>
+                </div>
+
+                <div class="delegate-entry">
+                    <p>Nayfat Badru</p>
+                    <span>Pakistan</span>
+                </div>
+
+                <div class="delegate-entry">
+                    <p>Shadia Abdallah</p>
+                    <span>Portugal</span>
+                </div>
+
+                <div class="delegate-entry">
+                    <p>Widad Suleiman</p>
+                    <span>Zimbabwe</span>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- RESOURCES -->
+
+        <section class="committee-resources section-padding">
+
+            <p class="section-eyebrow">06 — DELEGATE RESOURCES</p>
+
+            <h2>Prepare for committee.</h2>
+
+            <div class="resource-grid">
+
+                <div class="resource-card">
+                    <h3>Study Guide</h3>
+                    <p>Coming soon.</p>
+                </div>
+
+                <div class="resource-card">
+                    <h3>Research Resources</h3>
+                    <p>Coming soon.</p>
+                </div>
+
+                <div class="resource-card">
+                    <h3>Committee Documents</h3>
+                    <p>Coming soon.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+
+    <footer class="site-footer">
+
+        <div class="footer-main">
+
+            <div>
+                <h2>FISMUN<span>.</span></h2>
+                <p>Everyday Diplomacy in a VUCA Era.</p>
+            </div>
+
+            <div class="footer-info">
+                <p>9–10 JANUARY 2027</p>
+                <p>FEZA INTERNATIONAL SCHOOL</p>
+                <p>DAR ES SALAAM, TANZANIA</p>
             </div>
 
         </div>
-    </section>
 
-    <section class="committee-chairs section-padding">
-        <p class="section-eyebrow">05 — THE DAIS</p>
-        <h2>Meet your chairs.</h2>
-        <p>
-            Committee chairpersons will be announced
-            by the FISMUN Secretariat.
-        </p>
-    </section>
-
-</main>
-
-<footer class="site-footer">
-    <div class="footer-main">
-        <div>
-            <h2>FISMUN<span>.</span></h2>
-            <p>Everyday Diplomacy in a VUCA Era.</p>
+        <div class="footer-bottom">
+            <p>© 2027 FISMUN. ALL RIGHTS RESERVED.</p>
+            <a href="index.html#committees">BACK TO COMMITTEES ↑</a>
         </div>
 
-        <div class="footer-info">
-            <p>9–10 JANUARY 2027</p>
-            <p>FEZA INTERNATIONAL SCHOOL</p>
-            <p>DAR ES SALAAM, TANZANIA</p>
-        </div>
-    </div>
-
-    <div class="footer-bottom">
-        <p>© 2027 FISMUN. ALL RIGHTS RESERVED.</p>
-        <a href="index.html#committees">BACK TO COMMITTEES ↑</a>
-    </div>
-</footer>
+    </footer>
 
 </body>
 </html>
