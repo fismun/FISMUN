@@ -1,313 +1,439 @@
-<!DOCTYPE html>
 
+<!DOCTYPE html>
 <html lang="en">
 
 <head>
-
     <meta charset="UTF-8">
-
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>EVC | FISMUN 2027</title>
-
     <link rel="stylesheet" href="styles.css">
 
+    <style>
+        .delegate-list {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 12px;
+            margin-top: 25px;
+        }
+
+        .delegate-entry {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 15px;
+            padding: 15px 18px;
+            background: #172943;
+            border: 1px solid #344158;
+        }
+
+        .delegate-entry p {
+            color: #F4F0E7;
+            font-size: 13px;
+        }
+
+        .delegate-entry span {
+            color: #D7B78A;
+            font-size: 11px;
+            text-align: right;
+        }
+
+        .chair-list {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 18px;
+            margin-top: 25px;
+        }
+
+        .chair-card {
+            padding: 25px;
+            background: #172943;
+            border: 1px solid #344158;
+        }
+
+        .chair-card span {
+            color: #D7B78A;
+            font-size: 10px;
+            letter-spacing: 2px;
+        }
+
+        .chair-card h3 {
+            font-family: Georgia, serif;
+            font-size: 23px;
+            font-weight: normal;
+            margin-top: 10px;
+        }
+
+        .topic-card {
+            padding: 25px;
+            margin-top: 18px;
+            background: #172943;
+            border-left: 2px solid #D77B43;
+        }
+
+        .topic-card span {
+            color: #D7B78A;
+            font-size: 11px;
+            letter-spacing: 2px;
+        }
+
+        .topic-card p {
+            color: #F4F0E7;
+            font-size: 15px;
+            margin-top: 12px;
+        }
+
+        @media screen and (max-width: 600px) {
+            .delegate-list,
+            .chair-list {
+                grid-template-columns: 1fr;
+            }
+
+            .delegate-entry {
+                align-items: flex-start;
+                flex-direction: column;
+                gap: 5px;
+            }
+
+            .delegate-entry span {
+                text-align: left;
+            }
+        }
+    </style>
 </head>
 
 <body class="committee-page">
 
-<header class="site-header">
+    <!-- NAVIGATION -->
 
-    <nav class="navbar">
+    <header class="site-header">
+        <nav class="navbar">
 
-        <a href="index.html" class="brand">
+            <a href="index.html" class="brand">
+                FISMUN<span>.</span>
+                <small>2027</small>
+            </a>
 
-            FISMUN<span>.</span>
+            <ul class="nav-links">
+                <li><a href="index.html#home">Home</a></li>
+                <li><a href="index.html#about">About</a></li>
+                <li><a href="index.html#committees">Committees</a></li>
+                <li><a href="index.html#secretariat">Secretariat</a></li>
+            </ul>
 
-            <small>2027</small>
+            <a href="index.html#registration" class="nav-button">
+                CONFERENCE INFO
+            </a>
 
-        </a>
+        </nav>
+    </header>
 
-        <ul class="nav-links">
+    <main>
 
-            <li><a href="index.html#home">Home</a></li>
+        <!-- COMMITTEE HERO -->
 
-            <li><a href="index.html#about">About</a></li>
+        <section class="committee-hero">
 
-            <li><a href="index.html#committees">Committees</a></li>
+            <div class="committee-page-content">
 
-            <li><a href="index.html#secretariat">Secretariat</a></li>
+                <p class="section-eyebrow">
+                    FISMUN 2027 · COMMITTEE DIRECTORY
+                </p>
 
-        </ul>
+                <p class="committee-acronym">EVC</p>
 
-        <a href="index.html#registration" class="nav-button">
+                <h1>
+                    <span>Environmental</span>
+                    Committee
+                </h1>
 
-            CONFERENCE INFO
+                <p>
+                    A platform for addressing environmental challenges,
+                    promoting sustainability and encouraging international
+                    cooperation for a healthier planet.
+                </p>
 
-        </a>
+                <div class="committee-meta">
+                    <span>9–10 JANUARY 2027</span>
+                    <span>FEZA INTERNATIONAL SCHOOL</span>
+                </div>
 
-    </nav>
+            </div>
 
-</header>
+        </section>
 
-<main>
+        <!-- OVERVIEW -->
 
-    <!-- COMMITTEE HERO -->
+        <section class="committee-overview section-padding">
 
-    <section class="committee-hero">
+            <p class="section-eyebrow">01 — ABOUT THE COMMITTEE</p>
 
-        <div class="committee-page-content">
-
-            <p class="section-eyebrow">
-
-                FISMUN 2027 · COMMITTEE DIRECTORY
-
-            </p>
-
-            <p class="committee-acronym">EVC</p>
-
-            <h1>
-
-                <span>Environmental</span>
-
-                Committee
-
-            </h1>
+            <h2>Understanding EVC.</h2>
 
             <p>
-
-                A platform for addressing environmental challenges,
-
-                promoting sustainability and encouraging international
-
-                cooperation for a healthier planet.
-
+                The Environmental Committee provides a forum for
+                discussing environmental challenges and exploring
+                possible solutions through international cooperation.
             </p>
-
-            <div class="committee-meta">
-
-                <span>9–10 JANUARY 2027</span>
-
-                <span>FEZA INTERNATIONAL SCHOOL</span>
-
-            </div>
-
-        </div>
-
-    </section>
-
-    <!-- OVERVIEW -->
-
-    <section class="committee-overview section-padding">
-
-        <p class="section-eyebrow">01 — ABOUT THE COMMITTEE</p>
-
-        <h2>Understanding EVC.</h2>
-
-        <p>
-
-            The Environmental Committee provides a forum for
-
-            discussing environmental challenges and exploring
-
-            possible solutions through international cooperation.
-
-        </p>
-
-        <p>
-
-            Delegates examine how environmental policies,
-
-            sustainable practices and collective action can
-
-            contribute to protecting ecosystems and addressing
-
-            environmental concerns.
-
-        </p>
-
-    </section>
-
-    <!-- MANDATE -->
-
-    <section class="committee-mandate section-padding">
-
-        <p class="section-eyebrow">02 — THE MANDATE</p>
-
-        <h2>Areas of responsibility.</h2>
-
-        <div class="mandate-grid">
-
-            <div class="mandate-card">
-
-                <span>01</span>
-
-                <h3>Environmental Protection</h3>
-
-                <p>
-
-                    Exploring approaches to protecting ecosystems,
-
-                    biodiversity and natural resources.
-
-                </p>
-
-            </div>
-
-            <div class="mandate-card">
-
-                <span>02</span>
-
-                <h3>Climate Action</h3>
-
-                <p>
-
-                    Discussing responses to climate-related
-
-                    challenges and environmental risks.
-
-                </p>
-
-            </div>
-
-            <div class="mandate-card">
-
-                <span>03</span>
-
-                <h3>Sustainable Development</h3>
-
-                <p>
-
-                    Encouraging responsible resource use and
-
-                    environmentally sustainable development.
-
-                </p>
-
-            </div>
-
-        </div>
-
-    </section>
-
-    <!-- AGENDA -->
-
-    <section class="committee-agenda section-padding">
-
-        <p class="section-eyebrow">03 — CONFERENCE AGENDA</p>
-
-        <h2>Topics of discussion.</h2>
-
-        <div class="announcement-panel">
-
-            <span>AGENDA UPDATE</span>
-
-            <h3>Topics to be announced.</h3>
 
             <p>
-
-                Official EVC conference topics will be
-
-                published by the FISMUN Secretariat.
-
+                Delegates examine how environmental policies,
+                sustainable practices and collective action can
+                contribute to protecting ecosystems and addressing
+                environmental concerns.
             </p>
 
-        </div>
+        </section>
 
-    </section>
+        <!-- MANDATE -->
 
-    <!-- RESOURCES -->
+        <section class="committee-mandate section-padding">
 
-    <section class="committee-resources section-padding">
+            <p class="section-eyebrow">02 — THE MANDATE</p>
 
-        <p class="section-eyebrow">04 — DELEGATE RESOURCES</p>
+            <h2>Areas of responsibility.</h2>
 
-        <h2>Prepare for committee.</h2>
+            <div class="mandate-grid">
 
-        <div class="resource-grid">
+                <div class="mandate-card">
+                    <span>01</span>
+                    <h3>Environmental Protection</h3>
+                    <p>
+                        Exploring approaches to protecting ecosystems,
+                        biodiversity and natural resources.
+                    </p>
+                </div>
 
-            <div class="resource-card">
+                <div class="mandate-card">
+                    <span>02</span>
+                    <h3>Climate Action</h3>
+                    <p>
+                        Discussing responses to climate-related
+                        challenges and environmental risks.
+                    </p>
+                </div>
 
-                <h3>Study Guide</h3>
-
-                <p>Coming soon.</p>
+                <div class="mandate-card">
+                    <span>03</span>
+                    <h3>Sustainable Development</h3>
+                    <p>
+                        Encouraging responsible resource use and
+                        environmentally sustainable development.
+                    </p>
+                </div>
 
             </div>
 
-            <div class="resource-card">
+        </section>
 
-                <h3>Research Resources</h3>
+        <!-- AGENDA -->
 
-                <p>Coming soon.</p>
+        <section class="committee-agenda section-padding">
+
+            <p class="section-eyebrow">03 — CONFERENCE AGENDA</p>
+
+            <h2>Topics of discussion.</h2>
+
+            <div class="topic-card">
+                <span>TOPIC 01</span>
+                <p>
+                    How can rapidly urbanizing cities finance drainage,
+                    cooling infrastructure, and resilient housing for
+                    low-income residents before extreme weather
+                    events strike?
+                </p>
+            </div>
+
+            <div class="topic-card">
+                <span>TOPIC 02</span>
+                <p>
+                    How should producing and importing nations enforce
+                    environmental and labor standards across lithium/
+                    cobalt extraction and informal electronics recycling
+                    without pricing out clean-tech transitions?
+                </p>
+            </div>
+
+        </section>
+
+        <!-- CHAIRS -->
+
+        <section class="committee-chairs section-padding">
+
+            <p class="section-eyebrow">04 — THE DAIS</p>
+
+            <h2>Meet your chairs.</h2>
+
+            <p>
+                The EVC committee will be led by the following
+                members of the FISMUN Dais.
+            </p>
+
+            <div class="chair-list">
+
+                <div class="chair-card">
+                    <span>PRESIDENT CHAIR</span>
+                    <h3>Liyaan</h3>
+                </div>
+
+                <div class="chair-card">
+                    <span>CO-CHAIR</span>
+                    <h3>Natalia</h3>
+                </div>
 
             </div>
 
-            <div class="resource-card">
+        </section>
 
-                <h3>Committee Documents</h3>
+        <!-- DELEGATE DIRECTORY -->
 
-                <p>Coming soon.</p>
+        <section class="committee-resources section-padding">
 
+            <p class="section-eyebrow">05 — DELEGATE DIRECTORY</p>
+
+            <h2>Meet the delegates.</h2>
+
+            <p>
+                The countries represented in the Environmental
+                Committee at FISMUN 2027.
+            </p>
+
+            <div class="delegate-list">
+
+                <div class="delegate-entry">
+                    <p>Abbigail S. Dominico</p>
+                    <span>Chile</span>
+                </div>
+
+                <div class="delegate-entry">
+                    <p>Abigail Fredrick</p>
+                    <span>Indonesia</span>
+                </div>
+
+                <div class="delegate-entry">
+                    <p>Ally Abbas</p>
+                    <span>Vietnam</span>
+                </div>
+
+                <div class="delegate-entry">
+                    <p>Asya Orkmes</p>
+                    <span>Netherlands</span>
+                </div>
+
+                <div class="delegate-entry">
+                    <p>Atharva Joshi - V</p>
+                    <span>Ghana</span>
+                </div>
+
+                <div class="delegate-entry">
+                    <p>Balqis Hussein Swaleh</p>
+                    <span>Bolivia</span>
+                </div>
+
+                <div class="delegate-entry">
+                    <p>Bijaylaxmi Sahu - V</p>
+                    <span>Japan</span>
+                </div>
+
+                <div class="delegate-entry">
+                    <p>Colleen-Idah Maskat</p>
+                    <span>Democratic Republic of Congo</span>
+                </div>
+
+                <div class="delegate-entry">
+                    <p>Fatemah Mawji</p>
+                    <span>Pakistan</span>
+                </div>
+
+                <div class="delegate-entry">
+                    <p>Michelle Kamazima (D)</p>
+                    <span>Norway</span>
+                </div>
+
+                <div class="delegate-entry">
+                    <p>Prince Norman Sabuni</p>
+                    <span>Australia</span>
+                </div>
+
+                <div class="delegate-entry">
+                    <p>Prisha Amit Menon - N/V</p>
+                    <span>Nigeria</span>
+                </div>
+
+                <div class="delegate-entry">
+                    <p>Saniyazahra Dhalla</p>
+                    <span>Switzerland</span>
+                </div>
+
+                <div class="delegate-entry">
+                    <p>Sarah Narmin Ahsan</p>
+                    <span>Costa Rica</span>
+                </div>
+
+                <div class="delegate-entry">
+                    <p>Sharon-rose Daud</p>
+                    <span>South Korea</span>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- RESOURCES -->
+
+        <section class="committee-resources section-padding">
+
+            <p class="section-eyebrow">06 — DELEGATE RESOURCES</p>
+
+            <h2>Prepare for committee.</h2>
+
+            <div class="resource-grid">
+
+                <div class="resource-card">
+                    <h3>Study Guide</h3>
+                    <p>Coming soon.</p>
+                </div>
+
+                <div class="resource-card">
+                    <h3>Research Resources</h3>
+                    <p>Coming soon.</p>
+                </div>
+
+                <div class="resource-card">
+                    <h3>Committee Documents</h3>
+                    <p>Coming soon.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+
+    <footer class="site-footer">
+
+        <div class="footer-main">
+
+            <div>
+                <h2>FISMUN<span>.</span></h2>
+                <p>Everyday Diplomacy in a VUCA Era.</p>
+            </div>
+
+            <div class="footer-info">
+                <p>9–10 JANUARY 2027</p>
+                <p>FEZA INTERNATIONAL SCHOOL</p>
+                <p>DAR ES SALAAM, TANZANIA</p>
             </div>
 
         </div>
 
-    </section>
-
-    <!-- CHAIRS -->
-
-    <section class="committee-chairs section-padding">
-
-        <p class="section-eyebrow">05 — THE DAIS</p>
-
-        <h2>Meet your chairs.</h2>
-
-        <p>
-
-            Committee chairpersons will be announced
-
-            by the FISMUN Secretariat.
-
-        </p>
-
-    </section>
-
-</main>
-
-<footer class="site-footer">
-
-    <div class="footer-main">
-
-        <div>
-
-            <h2>FISMUN<span>.</span></h2>
-
-            <p>Everyday Diplomacy in a VUCA Era.</p>
-
+        <div class="footer-bottom">
+            <p>© 2027 FISMUN. ALL RIGHTS RESERVED.</p>
+            <a href="index.html#committees">BACK TO COMMITTEES ↑</a>
         </div>
 
-        <div class="footer-info">
-
-            <p>9–10 JANUARY 2027</p>
-
-            <p>FEZA INTERNATIONAL SCHOOL</p>
-
-            <p>DAR ES SALAAM, TANZANIA</p>
-
-        </div>
-
-    </div>
-
-    <div class="footer-bottom">
-
-        <p>© 2027 FISMUN. ALL RIGHTS RESERVED.</p>
-
-        <a href="index.html#committees">BACK TO COMMITTEES ↑</a>
-
-    </div>
-
-</footer>
+    </footer>
 
 </body>
-
 </html>
